@@ -23,6 +23,8 @@ Ze heeft een blindegeleidenhond als ze buiten in haar eentje op pad gaat. Aks ze
 
 Ze heeft liever geen commando's via spreken omdat je deze dan zo awkward moet inspreken als je in een openbare ruimte bent bijvoorbeeld. 
 
+Kleuren contrasten kan ze een beetje zien, hele grote letters kan ze ook redelijk lezen maar daar wordt ze erg moe van.
+
 Hobbys:
 
 * Lezen
@@ -37,6 +39,8 @@ Karakter:
 * Is actief in dit project (we kunnen haar gewoon mailen als we vragen hebben of als ze snel iets kan testen)
 
 Ze gebruikt screenreader JAWS en op de iPhone gebruikt ze de screen reader die daar op staat. Ze luistert vaak voor teksten, behalve als het code of wiskundige dingen zijn, dan gebruikt ze de braille lezer.
+
+
 
 
 
