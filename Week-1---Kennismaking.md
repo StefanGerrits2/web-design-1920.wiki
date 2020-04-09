@@ -40,6 +40,10 @@ Karakter:
 
 Ze gebruikt screenreader JAWS en op de iPhone gebruikt ze de screen reader die daar op staat. Ze luistert vaak voor teksten, behalve als het code of wiskundige dingen zijn, dan gebruikt ze de braille lezer.
 
+### Voorbereidingen voor volgende week
+* Zorg ervoor dat de handen en toetsenbord worden gefilmd voor het testen
+* Zorg voor een testbaar protoype
+
 
 
 
